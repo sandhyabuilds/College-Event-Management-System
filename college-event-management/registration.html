@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Register your interest in an upcoming ITM campus event."
+    />
+    <title>Event Registration | ITM EVENTS</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html" aria-label="ITM Events home"
+          ><span class="brand-mark"><img src="Layer-1.png" alt="" /></span
+          ><span class="brand-copy"
+            >ITM EVENTS<small
+              >Institute of Technology &amp; Management</small
+            ></span
+          ></a
+        ><input
+          class="nav-toggle"
+          type="checkbox"
+          id="nav-toggle"
+          aria-label="Toggle navigation"
+        /><label class="nav-toggle-label" for="nav-toggle"
+          ><span></span><span></span><span></span
+        ></label>
+        <nav class="main-nav" aria-label="Main navigation">
+          <a href="index.html">Home</a><a href="about.html">About</a
+          ><a href="events.html">Events</a><a href="contact.html">Contact</a
+          ><a class="button button-small active-button" href="registration.html"
+            >Register <span>↗</span></a
+          >
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="page-hero page-hero-register">
+        <div class="container page-hero-content">
+          <span class="eyebrow eyebrow-light">TAKE THE FIRST STEP</span>
+          <h1>Count me <span>in.</span></h1>
+          <p>
+            Choose your event, tell us a little about yourself, and we’ll see
+            you there.
+          </p>
+          <div class="breadcrumbs">
+            <a href="index.html">Home</a><span>/</span><span>Registration</span>
+          </div>
+        </div>
+      </section>
+      <section class="section section-padded form-page">
+        <div class="container form-layout">
+          <aside class="form-aside">
+            <span class="eyebrow">A FEW QUICK DETAILS</span>
+            <h2>Make your<br />moment <span>happen.</span></h2>
+            <p>
+              Complete the form to register your interest. Event details and
+              dates are shared by the organizers.
+            </p>
+            <div class="form-aside-note">
+              <span class="aside-note-icon">✦</span>
+              <div>
+                <strong>Before you begin</strong
+                ><span
+                  >Have your enrollment number and current course details
+                  handy.</span
+                >
+              </div>
+            </div>
+            <div class="form-aside-image">
+              <img
+                src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&amp;fit=crop&amp;w=800&amp;q=85"
+                alt="Students collaborating at a campus event"
+              />
+            </div>
+          </aside>
+          <form class="form-card" id="registration-form">
+            <div class="form-card-heading">
+              <div>
+                <span class="eyebrow">ITM EVENTS</span>
+                <h2>Student registration</h2>
+              </div>
+              <span class="required-note"><i>*</i> Required fields</span>
+            </div>
+            <div class="form-grid">
+              <div class="form-field">
+                <label for="student-name">Student name <span>*</span></label
+                ><input
+                  id="student-name"
+                  name="student-name"
+                  type="text"
+                  placeholder="Your full name"
+                  autocomplete="name"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="enrollment">Enrollment number <span>*</span></label
+                ><input
+                  id="enrollment"
+                  name="enrollment"
+                  type="text"
+                  placeholder="e.g. 24ITM001"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="email">Email address <span>*</span></label
+                ><input
+                  id="email"
+                  name="email"
+                  type="email"
+                  placeholder="you@example.com"
+                  autocomplete="email"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="phone">Mobile number <span>*</span></label
+                ><input
+                  id="phone"
+                  name="phone"
+                  type="tel"
+                  placeholder="+91 00000 00000"
+                  autocomplete="tel"
+                  required
+                />
+              </div>
+              <div class="form-field">
+                <label for="department">Department <span>*</span></label
+                ><select id="department" name="department" required>
+                  <option value="" selected disabled>
+                    Select your department
+                  </option>
+                  <option>Computer Science &amp; Engineering</option>
+                  <option>Information Technology</option>
+                  <option>Electronics &amp; Communication Engineering</option>
+                  <option>Mechanical Engineering</option>
+                  <option>Electrical Engineering</option>
+                  <option>Management</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-field">
+                <label for="year">Year / semester <span>*</span></label
+                ><select id="year" name="year" required>
+                  <option value="" selected disabled>Select your year</option>
+                  <option>1st year</option>
+                  <option>2nd year</option>
+                  <option>3rd year</option>
+                  <option>4th year</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-field form-field-full">
+                <label for="event">Choose an event <span>*</span></label
+                ><select id="event" name="event" required>
+                  <option value="" selected disabled>
+                    Select the event you’re interested in
+                  </option>
+                  <option>Technical Fest</option>
+                  <option>Cultural Fest</option>
+                  <option>Hackathon</option>
+                  <option>Coding Competition</option>
+                  <option>Sports Events</option>
+                  <option>Workshops</option>
+                  <option>Seminars</option>
+                  <option>Freshers Party</option>
+                  <option>Farewell Party</option>
+                </select>
+              </div>
+              <div class="form-field form-field-full">
+                <label class="checkbox-label"
+                  ><input type="checkbox" name="updates" value="yes" /><span
+                    >I’d like to hear about event updates and campus
+                    activities.</span
+                  ></label
+                >
+              </div>
+              <div class="form-field form-field-full">
+                <button class="button form-submit" type="submit">
+                  Submit registration <span>↗</span>
+                </button>
+                <p class="form-disclaimer">
+                  Demo registration. Details stay in local storage on this browser and device.
+                </p>
+              </div>
+            </div>
+          </form>
+        </div>
+        <div class="container my-registrations" id="my-registrations" aria-live="polite"></div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-main">
+        <div class="footer-about">
+          <a class="brand brand-footer" href="index.html"
+            ><span class="brand-mark">ITM</span
+            ><span class="brand-copy"
+              >EVENTS<small
+                >Institute of Technology &amp; Management</small
+              ></span
+            ></a
+          >
+          <p>
+            Bringing the ITM community together, one great campus moment at a
+            time.
+          </p>
+        </div>
+        <div class="footer-column">
+          <h3>Explore</h3>
+          <a href="about.html">About us</a><a href="events.html">All events</a
+          ><a href="registration.html">Register</a
+          ><a href="admin.html">Admin dashboard</a>
+        </div>
+        <div class="footer-column">
+          <h3>Find us</h3>
+          <span>Institute of Technology and Management</span
+          ><span>GIDA, Gorakhpur, Uttar Pradesh</span
+          ><a href="contact.html">Contact the team →</a>
+        </div>
+        <div class="footer-column">
+          <h3>Follow along</h3>
+          <a href="https://www.instagram.com/" target="_blank" rel="noreferrer"
+            >Instagram ↗</a
+          ><a href="https://www.linkedin.com/" target="_blank" rel="noreferrer"
+            >LinkedIn ↗</a
+          ><a href="https://www.facebook.com/" target="_blank" rel="noreferrer"
+            >Facebook ↗</a
+          >
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© 2026 ITM EVENTS · Student life, brought together.</span
+        ><span>Made for the ITM community in Gorakhpur.</span>
+      </div>
+    </footer>
+  </body>
+</html>
